@@ -2,6 +2,7 @@ import React from 'react';
 import { Testimony } from './Testimony';
 import cliente1 from '../../img/cliente1.svg'
 import cliente2 from '../../img/cliente2.svg'
+import cliente3 from '../../img/cliente3.svg'
 
 export const Testimonies = ({ title, subtitle }) => {
     return (
@@ -14,8 +15,9 @@ export const Testimonies = ({ title, subtitle }) => {
                     className="carousel slide carousel-dark mx-auto my-5"
                 >
                     <div className="carousel-inner">
-                        <Testimony title='Juan Carlos' subtitle='Web develop project manager' img={cliente1} className='carousel-item active' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat possimus ab ipsum vitae laboriosam!' />
-                        <Testimony title='Juan Carlos' subtitle='Web develop project manager' img={cliente2} className='carousel-item' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat possimus ab ipsum vitae laboriosam!' />
+                        <Testimony title='Juan Carlos' subtitle='Web develop project manager' img={cliente1} className='carousel-item active' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat possimus ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam!' />
+                        <Testimony title='Queta flores' subtitle='Backend django developer' img={cliente2} className='carousel-item' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat possimus ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam!' />
+                        <Testimony title='Rodriguez Fernandez' subtitle='Frontend react developer' img={cliente3} className='carousel-item' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, placeat possimus ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam! ab ipsum vitae laboriosam!' />
                     </div>
                     <button
                         className="carousel-control-prev"

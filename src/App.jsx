@@ -29,11 +29,28 @@ export const App = () => {
                 reprehenderit ratione"
             />
             <Experience />
-            <Projects title='Projects' subtitle='Some of my best projects ever made' />
-            <Testimonies title='Testimonies' subtitle='Customers' />
-            <Articles title='Articles' subtitle='Most recent articles' items={['First item', 'Second item', 'Third item', 'Fourth item', 'Fifth item']} />
-            <Contact title='Lets talk' subtitle='Lets create a new project together' buttonTitle='Contact' />
-            <Footer/>
+            <Projects
+                title="Projects"
+                subtitle="Some of my best projects ever made"
+            />
+            <Testimonies title="Testimonies" subtitle="Customers" />
+            <Articles
+                title="Articles"
+                subtitle="Most recent articles"
+                items={[
+                    'First item',
+                    'Second item',
+                    'Third item',
+                    'Fourth item',
+                    'Fifth item',
+                ]}
+            />
+            <Contact
+                title="Lets talk"
+                subtitle="Lets create a new project together"
+                buttonTitle="Contact"
+            />
+            <Footer />
         </>
     );
 };

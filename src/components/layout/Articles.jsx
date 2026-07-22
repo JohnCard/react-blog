@@ -2,7 +2,7 @@ import React from 'react';
 
 export const Articles = ({ title, subtitle, items }) => {
     return (
-        <section className='articles-section'>
+        <section className="articles-section">
             <h2 className="text-center my-5">{title}</h2>
             <div className="card mx-auto">
                 <div className="card-header fw-bold">{subtitle}</div>
